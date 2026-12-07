@@ -1,0 +1,8 @@
+=== STRUK BELANJA ===
+Produk: Kopi Hitam
+Jumlah: 3
+Total: Rp30000
+Bayar: Rp30000
+Kembalian: Rp0
+Sisa Stok: 2
+=====================
